@@ -162,8 +162,9 @@
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-16">
-                    <!-- Mechanic 1: Top 5 -->
-                    <div class="bg-white p-6 md:p-10 relative group border border-gray-100 hover:border-wine-800 shadow-sm transition duration-500 rounded-[5px]">
+                <!-- Mechanic 1: Top 5 -->
+                <div class="flex flex-col">
+                    <div class="bg-white p-6 md:p-10 relative group border border-gray-100 hover:border-wine-800 shadow-sm transition duration-500 rounded-[5px] flex-grow">
                         <div class="absolute top-0 right-0 p-4 md:p-6 text-gray-100 group-hover:text-wine-800/10 transition duration-500">
                             <span class="font-heading text-6xl md:text-8xl font-light tracking-[0.05em]">5</span>
                         </div>
@@ -180,24 +181,34 @@
                             </div>
                         </div>
                     </div>
+                    <!-- Espaçador invisível para forçar a mesma altura exata do cartão branco ao lado no Desktop -->
+                    <p class="mt-4 px-1 text-xs md:text-sm invisible hidden md:block select-none" aria-hidden="true">
+                        Posteriormente será realizado um sorteio com todos os números gerados e serão selecionados 5 ganhadores únicos. Esses números são exclusivos para os clientes IsaEx.
+                    </p>
+                </div>
 
-                    <!-- Mechanic 2: Os Obstinados -->
-                    <div class="bg-white p-6 md:p-10 relative group border border-gray-100 hover:border-wine-800 shadow-sm transition duration-500 rounded-[5px]">
-                        <div class="absolute top-0 right-0 p-4 md:p-6 text-gray-100 group-hover:text-wine-800/10 transition duration-500">
-                            <span class="font-heading text-6xl md:text-8xl font-light tracking-[0.05em]">5</span>
-                        </div>
-                        <div class="relative z-10">
-                            <h3 class="font-heading font-light uppercase tracking-[0.05em] text-xl md:text-2xl text-gray-900 mb-4 pr-10 break-words">Os Obstinados: O Legado</h3>
-                            <p class="text-gray-600 font-light leading-relaxed mb-2 text-sm md:text-base">
-                                Uma homenagem a quem confiou em nós desde o início. Serão sorteadas 5 vagas exclusivas para clientes da época da IsaEx que realizarem aportes líquidos* qualificáveis.
-                            </p>
-                            <p class="text-[10px] md:text-xs text-gray-400 mb-6 italic">*Aportes líquidos: total de aportes menos resgates.</p>
+                <!-- Mechanic 2: Os Obstinados -->
+                <div class="flex flex-col">
+                    <div class="bg-white p-6 md:p-10 relative group border border-gray-100 hover:border-wine-800 shadow-sm transition duration-500 rounded-[5px] flex-grow">
+                            <div class="absolute top-0 right-0 p-4 md:p-6 text-gray-100 group-hover:text-wine-800/10 transition duration-500">
+                                <span class="font-heading text-6xl md:text-8xl font-light tracking-[0.05em]">5</span>
+                            </div>
+                            <div class="relative z-10">
+                                <h3 class="font-heading font-light uppercase tracking-[0.05em] text-xl md:text-2xl text-gray-900 mb-4 pr-10 break-words">Os Obstinados: O Legado</h3>
+                                <p class="text-gray-600 font-light leading-relaxed mb-2 text-sm md:text-base">
+                                    A cada 5k de aportes líquidos* qualificáveis você ganha um número aleatório.
+                                </p>
+                                <p class="text-[10px] md:text-xs text-gray-400 mb-6 italic">*Aportes líquidos: total de aportes menos resgates.</p>
 
-                            <div class="pt-5 md:pt-6 border-t border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                                <span class="text-[10px] md:text-xs uppercase tracking-widest font-bold text-wine-800">Critério:</span>
-                                <span class="text-xs md:text-sm text-gray-500 italic">Aportes líquidos* > R$5 mil em Junho</span>
+                                <div class="pt-5 md:pt-6 border-t border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                                    <span class="text-[10px] md:text-xs uppercase tracking-widest font-bold text-wine-800">Critério:</span>
+                                    <span class="text-xs md:text-sm text-gray-500 italic">A cada 5k de aportes = 1 número aleatório</span>
+                                </div>
                             </div>
                         </div>
+                        <p class="mt-4 px-1 text-xs md:text-sm text-gray-500 text-left leading-relaxed">
+                            Posteriormente será realizado um sorteio com todos os números gerados e serão selecionados 5 ganhadores únicos. Esses números são exclusivos para os clientes IsaEx.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -215,10 +226,6 @@
                 <!-- Conteúdo das Regras -->
                 <div class="w-full md:w-2/3 text-left">
                     <ul class="text-gray-600 text-sm md:text-base font-light space-y-4 list-disc list-inside marker:text-wine-800/50">
-                        <li>
-                            <span class="font-bold text-wine-800 text-base md:text-lg">A cada 5k de aportes qualificáveis você ganha um número aleatório.</span>
-                            Posteriormente será realizado um sorteio com todos os números gerados e serão selecionados 5 ganhadores únicos. Esses números são exclusivos para os clientes IsaEx.
-                        </li>
                         <li>O período válido para aporte será de 1º a 30 de junho.</li>
                         <li class="font-bold text-wine-800 text-base md:text-lg">A premiação não inclui passagem, hospedagem ou qualquer outro custo de deslocamento.</li>
                         <li>A data do jantar ainda será definida e comunicada posteriormente.</li>
